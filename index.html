@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riyad Tofik · Frontend Developer</title>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== ANIMATED NIGHT SKY (for dark mode) ===== -->
+  <div id="night-sky" class="night-sky" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Riyad Tofik – Home">Riyad<span>.</span></a>
+
+      <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting reveal">Hello, I'm</p>
+          <h1 class="hero-name reveal">Riyad Tofik</h1>
+          <h2 class="hero-title reveal">
+            <span class="typing-text" id="typing-text"></span>
+            <span class="cursor">|</span>
+          </h2>
+          <p class="hero-description reveal">
+            I create modern, responsive, and beautiful websites using HTML, CSS, and JavaScript.
+            Passionate about clean code and delightful user experiences.
+          </p>
+          <div class="hero-buttons reveal">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="hero-socials reveal">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://t.me/Riyad7264" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://facebook.com/Riyad Tofik" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/triyad7264" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image reveal">
+          <div class="image-frame">
+            <img src="photo.png" alt="Riyad Tofik – Frontend Developer" loading="eager" />
+          </div>
+          <div class="glow-ring"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="images/profile.jpg" alt="Riyad Tofik" loading="lazy" />
+          </div>
+          <div class="about-text reveal">
+            <p>
+              I am a passionate frontend developer interested in building beautiful, interactive, and user-friendly websites.
+              I enjoy learning modern technologies and solving real-world problems through programming.
+            </p>
+            <p>
+              Based in Ethiopia, I focus on writing clean, maintainable code and creating interfaces that feel both
+              elegant and effortless to use.
+            </p>
+            <ul class="about-info">
+              <li><strong>Location:</strong> Ethiopia</li>
+              <li><strong>Email:</strong> riyadtofik8@gmail.com</li>
+              <li><strong>Phone:</strong> 0915809188</li>
+            </ul>
+            <div class="about-actions">
+              <a href="mailto:riyadtofik8@gmail.com" class="btn btn-primary">Hire Me</a>
+              <!-- CV download button hidden because no file provided -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <i class="fab fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Semantic and accessible markup.</p>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Modern layouts, animations, and responsive design.</p>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Interactive and dynamic web experiences.</p>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first, fluid grids, and flexible images.</p>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fab fa-git-alt"></i>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and collaborative workflows.</p>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fas fa-pencil-ruler"></i>
+            <h3>UI/UX Design</h3>
+            <p>User-centered design and prototyping.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="services section">
+      <div class="container">
+        <h2 class="section-title reveal">My <span>Services</span></h2>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <i class="fas fa-code"></i>
+            <h3>Frontend Development</h3>
+            <p>Building modern, performant web interfaces with HTML, CSS, and JavaScript.</p>
+          </div>
+          <div class="service-card reveal">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Website Design</h3>
+            <p>Websites that look great and work perfectly on every screen size.</p>
+          </div>
+          <div class="service-card reveal">
+            <i class="fas fa-paint-brush"></i>
+            <h3>Website UI Design</h3>
+            <p>Clean, elegant, and user-friendly interface designs.</p>
+          </div>
+          <div class="service-card reveal">
+            <i class="fas fa-tools"></i>
+            <h3>Website Maintenance</h3>
+            <p>Keeping your website updated, secure, and running smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="images/project1.jpg" alt="Human Resource Management System" loading="lazy" />
+            </div>
+            <div class="project-content">
+              <h3>Human Resource Management System</h3>
+              <p>A modern responsive personal portfolio website.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary" target="_blank" rel="noopener">Live Demo</a>
+                <a href="#" class="btn btn-small btn-outline" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="images/project2.jpg" alt="Student Management System" loading="lazy" />
+            </div>
+            <div class="project-content">
+              <h3>Student Management System</h3>
+              <p>A system designed to manage student information.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary" target="_blank" rel="noopener">Live Demo</a>
+                <a href="#" class="btn btn-small btn-outline" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="images/project3.jpg" alt="Your Project Name" loading="lazy" />
+            </div>
+            <div class="project-content">
+              <h3>Your Project Name</h3>
+              <p>Write your project description.</p>
+              <div class="project-actions">
+                <!-- Buttons hidden because links not supplied -->
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE & EDUCATION TIMELINE ===== -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <h2 class="section-title reveal">Experience &amp; <span>Education</span></h2>
+        <div class="timeline">
+          <!-- Education -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Education</h3>
+              <p><strong>Shakib Abdullahi Secondary School</strong> &amp; <strong>Oda Bultum University</strong></p>
+              <p>Building a strong foundation in computer science and web development.</p>
+            </div>
+          </div>
+          <!-- Learning Journey -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Learning Journey</h3>
+              <p>Self-taught frontend developer, continuously exploring modern technologies, UI/UX principles, and best practices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+        <p class="contact-invite reveal">Have a project in mind or just want to say hello? I’d love to hear from you.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:riyadtofik8@gmail.com">riyadtofik8@gmail.com</a>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+251915809188">0915809188</a>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Ethiopia</span>
+            </div>
+            <div class="contact-socials">
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://t.me/Riyad7264" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+              <a href="https://facebook.com/Riyad Tofik" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://instagram.com/triyad7264" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <small class="error-message" id="name-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              <small class="error-message" id="email-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+              <small class="error-message" id="subject-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+              <small class="error-message" id="message-error"></small>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            <p class="form-note">This will open your email client to send the message.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Riyad<span>.</span></a>
+        <p>Frontend Developer crafting modern, responsive, and elegant web experiences.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://t.me/Riyad7264" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:riyadtofik8@gmail.com">riyadtofik8@gmail.com</a></p>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+251915809188">0915809188</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Ethiopia</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Riyad Tofik. All rights reserved.</p>
+      </div>
+    </div>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
